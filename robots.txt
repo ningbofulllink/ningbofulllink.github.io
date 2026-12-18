@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://idealufficiosss.github.io/ningbo-full-link/sitemap.xml
+Sitemap: https://ningbofulllink.github.io/sitemap.xml
