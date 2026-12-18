@@ -405,12 +405,76 @@ footer img{height:50px;width:auto;border-radius:4px}
   <div class="wrap">
     <div style="display:flex;align-items:center;gap:18px">
       <img src="img/logo-full.png" alt="Full Link – Max &amp; Input">
-      <div>© <span id="yr">2026</span> Ningbo Full Link International Trading Co., Ltd. · 宁波孚林国际贸易有限公司<br>USCC 91330200MA282RLJ1X</div>
+      <div>© <span id="yr">2026</span> Ningbo Full Link International Trading Co., Ltd. · 宁波孚林国际贸易有限公司<br>USCC 91330200MA282RLJ1X<div class="flink"><button data-ck="policy" data-i="ft_pol"></button><button data-ck="custom" data-i="ft_pref"></button></div></div>
     </div>
     <nav class="fnav"><a href="#progetto" data-i="nav_about"></a><a href="#risparmio" data-i="nav_save"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a></nav>
     <a href="#top" class="totop" aria-label="Top"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
   </div>
 </footer>
+
+<!-- COOKIE CONSENT -->
+<style>
+.ck{position:fixed;left:20px;right:20px;bottom:20px;z-index:150;max-width:560px;background:#fff;color:var(--ink);border-radius:20px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(8,25,42,.28);padding:24px 24px 20px;transform:translateY(130%);opacity:0;transition:transform .6s var(--ease),opacity .4s}
+.ck.on{transform:none;opacity:1}
+.ck h3{font-size:17px;color:var(--navy);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.ck p{font-size:14px;color:var(--muted);margin-bottom:16px}
+.ck p a,.ckm a{color:var(--blue-d);font-weight:600;text-decoration:underline}
+.ckb{display:flex;gap:10px;flex-wrap:wrap}
+.ckb button{flex:1 1 auto;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:11px;padding:11px 16px;font:700 14px "Plus Jakarta Sans","PingFang SC","Microsoft YaHei",sans-serif;cursor:pointer;transition:.2s}
+.ckb button:hover{border-color:var(--blue)}
+.ckb button.pr{background:var(--navy);border-color:var(--navy);color:#fff}
+.ckb button.pr:hover{background:var(--navy-3)}
+.ckx{position:absolute;right:14px;top:12px;border:0;background:none;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:6px}
+.ckov{position:fixed;inset:0;z-index:160;background:rgba(8,25,42,.6);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}
+.ckov.on{display:flex}
+.ckm{position:relative;background:#fff;border-radius:22px;max-width:620px;width:100%;max-height:86vh;overflow:auto;padding:30px 30px 24px;box-shadow:0 40px 100px rgba(0,0,0,.35)}
+.ckm h3{font-size:22px;color:var(--navy);margin-bottom:10px;letter-spacing:-.01em}
+.ckm h4{font-size:15.5px;color:var(--navy);margin:18px 0 6px}
+.ckm p,.ckm li{font-size:14.5px;color:var(--muted)}
+.ckm ul{padding-left:18px;margin:6px 0}
+.cat{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:16px 0;border-top:1px solid var(--line)}
+.cat b{display:block;color:var(--navy);font-size:15.5px;margin-bottom:3px}
+.cat small{font-size:13.5px;color:var(--muted);display:block}
+.sw{position:relative;flex:none;width:46px;height:26px;margin-top:2px}
+.sw input{opacity:0;width:0;height:0;position:absolute}
+.sw span{position:absolute;inset:0;border-radius:999px;background:#CBD5E1;cursor:pointer;transition:.25s}
+.sw span::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:.25s}
+.sw input:checked+span{background:var(--blue)}
+.sw input:checked+span::after{transform:translateX(20px)}
+.sw input:disabled+span{opacity:.55;cursor:not-allowed}
+.sw input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.ckm .ckb{margin-top:20px}
+.flink{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.flink button{border:0;background:none;color:#7F95A8;font:600 13px "Plus Jakarta Sans","PingFang SC","Microsoft YaHei",sans-serif;cursor:pointer;padding:0}
+.flink button:hover{color:#fff}
+@media(max-width:560px){.ck{left:10px;right:10px;bottom:10px;padding:20px 18px 16px}.ckm{padding:24px 20px 20px}}
+</style>
+<div class="ck" id="ck" role="dialog" aria-live="polite" aria-labelledby="ckh">
+  <button class="ckx" data-ck="reject" aria-label="Chiudi">&times;</button>
+  <h3 id="ckh">🍪 <span data-i="ck_t"></span></h3>
+  <p><span data-i="ck_p"></span> <a href="#" data-ck="policy" data-i="ck_more"></a></p>
+  <div class="ckb"><button data-ck="reject" data-i="ck_rej"></button><button data-ck="custom" data-i="ck_cus"></button><button class="pr" data-ck="all" data-i="ck_all"></button></div>
+</div>
+<div class="ckov" id="ckc" role="dialog" aria-modal="true" aria-labelledby="ckch">
+  <div class="ckm">
+    <button class="ckx" data-ck="close" aria-label="Chiudi">&times;</button>
+    <h3 id="ckch" data-i="ck_ct"></h3>
+    <p data-i="ck_cp"></p>
+    <div class="cat"><div><b data-i="ck_n"></b><small data-i="ck_nd"></small></div><label class="sw"><input type="checkbox" checked disabled><span></span></label></div>
+    <div class="cat"><div><b data-i="ck_f"></b><small data-i="ck_fd"></small></div><label class="sw"><input type="checkbox" id="ck_pref"><span></span></label></div>
+    <div class="cat"><div><b data-i="ck_s"></b><small data-i="ck_sd"></small></div><label class="sw"><input type="checkbox" id="ck_stat"><span></span></label></div>
+    <p style="margin-top:6px"><a href="#" data-ck="policy" data-i="ck_more"></a></p>
+    <div class="ckb"><button data-ck="reject" data-i="ck_rej"></button><button data-ck="save" data-i="ck_save"></button><button class="pr" data-ck="all" data-i="ck_all"></button></div>
+  </div>
+</div>
+<div class="ckov" id="ckp" role="dialog" aria-modal="true" aria-labelledby="ckph">
+  <div class="ckm">
+    <button class="ckx" data-ck="closep" aria-label="Chiudi">&times;</button>
+    <h3 id="ckph" data-i="pol_t"></h3>
+    <div id="pol"></div>
+    <div class="ckb"><button class="pr" data-ck="closep" data-i="ck_close"></button></div>
+  </div>
+</div>
 
 <script>
 {
@@ -495,7 +559,27 @@ it:{
  ddt:"Filiera locale",
  ddp:"Materie prime e componenti dai distretti industriali della zona, con tempi e costi di approvvigionamento ridotti.",
  det:"Servizi condivisi e agevolazioni",
- dep:"Amministrazione, logistica e servizi di supporto condivisi, oltre alle agevolazioni previste per gli investitori esteri."
+ dep:"Amministrazione, logistica e servizi di supporto condivisi, oltre alle agevolazioni previste per gli investitori esteri.",
+ ck_t:"Rispettiamo la tua privacy",
+ ck_p:"Usiamo solo strumenti tecnici: nessun cookie pubblicitario o di profilazione. Con il tuo consenso il sito ricorda la lingua scelta.",
+ ck_more:"Informativa cookie",
+ ck_rej:"Rifiuta",
+ ck_cus:"Personalizza",
+ ck_all:"Accetta tutti",
+ ck_save:"Salva le preferenze",
+ ck_close:"Chiudi",
+ ck_ct:"Preferenze cookie",
+ ck_cp:"Scegli quali categorie attivare. Puoi cambiare idea in qualsiasi momento dal link in fondo alla pagina.",
+ ck_n:"Necessari",
+ ck_nd:"Indispensabili per il funzionamento del sito e per ricordare questa scelta. Sempre attivi.",
+ ck_f:"Preferenze",
+ ck_fd:"Ricordano la lingua selezionata alla visita successiva.",
+ ck_s:"Statistiche",
+ ck_sd:"Al momento non utilizzate. Se in futuro misureremo le visite, lo faremo solo con il tuo consenso.",
+ pol_t:"Informativa sui cookie e sulla privacy",
+ pol_html:"<p>Questa informativa spiega come il sito <b>ningbofulllink.github.io</b> utilizza cookie e strumenti simili.</p>\n<h4>Titolare</h4><p>Ningbo Full Link International Trading Co., Ltd., Room 401, Bund Building, No. 132 Renmin Road, Jiangbei District, Ningbo 315020, Cina. Contatto: edoardo.albayrouti@aureasolarenergy.com</p>\n<h4>Cosa memorizziamo</h4><ul>\n<li><b>Necessari</b> – la tua scelta sui cookie, conservata per 6 mesi. Senza questa informazione il banner ricomparirebbe a ogni visita.</li>\n<li><b>Preferenze</b> – la lingua del sito (IT, EN, 中文), solo se dai il consenso. Resta sul tuo dispositivo e non viene inviata a nessuno.</li>\n<li><b>Statistiche</b> – al momento il sito non utilizza strumenti di misurazione. Se in futuro li introdurremo, saranno attivati solo per chi ha dato il consenso.</li></ul>\n<p>Il sito non usa cookie pubblicitari o di profilazione e non carica contenuti di terze parti. I link a Google Maps e Amap aprono siti esterni, soggetti alle rispettive informative.</p>\n<h4>Richieste via email</h4><p>Se ci scrivi, usiamo i dati che ci invii (nome, azienda, recapiti) solo per rispondere alla tua richiesta e non li cediamo a terzi. Puoi chiederne in ogni momento la consultazione o la cancellazione scrivendo all'indirizzo indicato sopra.</p>\n<h4>Modificare la scelta</h4><p>Puoi cambiare le tue preferenze in qualsiasi momento dal link «Preferenze cookie» in fondo alla pagina.</p>\n<p><small>Ultimo aggiornamento: dicembre 2026</small></p>",
+ ft_pol:"Privacy e cookie",
+ ft_pref:"Preferenze cookie"
 },
 en:{
  skip:"Skip to content",copy:"Copy",copied:"Copied",ptitle:"Ningbo Full Link – Italian business park in Ningbo",pdesc:"Manufacture in China with an Italian partner: ready-to-use facilities in Ningbo for Italian and European SMEs, with estimated production cost savings of 45–65%.",
@@ -552,7 +636,27 @@ en:{
  ddt:"Local supply chain",
  ddp:"Raw materials and components from nearby industrial districts, with shorter lead times and lower sourcing costs.",
  det:"Shared services and incentives",
- dep:"Shared administration, logistics and support services, plus the incentives available to foreign investors."
+ dep:"Shared administration, logistics and support services, plus the incentives available to foreign investors.",
+ ck_t:"We respect your privacy",
+ ck_p:"We only use technical tools: no advertising or profiling cookies. With your consent, the site remembers your language.",
+ ck_more:"Cookie notice",
+ ck_rej:"Reject",
+ ck_cus:"Customise",
+ ck_all:"Accept all",
+ ck_save:"Save preferences",
+ ck_close:"Close",
+ ck_ct:"Cookie preferences",
+ ck_cp:"Choose which categories to enable. You can change your mind at any time from the link at the bottom of the page.",
+ ck_n:"Necessary",
+ ck_nd:"Required for the site to work and to remember this choice. Always on.",
+ ck_f:"Preferences",
+ ck_fd:"Remember your selected language on your next visit.",
+ ck_s:"Statistics",
+ ck_sd:"Not currently used. If we measure visits in future, we will only do so with your consent.",
+ pol_t:"Cookie and privacy notice",
+ pol_html:"<p>This notice explains how <b>ningbofulllink.github.io</b> uses cookies and similar technologies.</p>\n<h4>Data controller</h4><p>Ningbo Full Link International Trading Co., Ltd., Room 401, Bund Building, No. 132 Renmin Road, Jiangbei District, Ningbo 315020, China. Contact: edoardo.albayrouti@aureasolarenergy.com</p>\n<h4>What we store</h4><ul>\n<li><b>Necessary</b> – your cookie choice, kept for 6 months. Without it, the banner would appear on every visit.</li>\n<li><b>Preferences</b> – the site language (IT, EN, 中文), only with your consent. It stays on your device and is not sent to anyone.</li>\n<li><b>Statistics</b> – the site does not currently use any analytics tools. If we add them in future, they will run only for visitors who have consented.</li></ul>\n<p>The site uses no advertising or profiling cookies and loads no third-party content. Links to Google Maps and Amap open external sites, which have their own policies.</p>\n<h4>Email enquiries</h4><p>If you write to us, we use the details you send (name, company, contact details) only to reply to your enquiry and do not share them with third parties. You can ask to access or delete them at any time by writing to the address above.</p>\n<h4>Changing your choice</h4><p>You can change your preferences at any time from the “Cookie preferences” link at the bottom of the page.</p>\n<p><small>Last updated: December 2026</small></p>",
+ ft_pol:"Privacy & cookies",
+ ft_pref:"Cookie preferences"
 },
 zh:{
  skip:"跳到内容",copy:"复制",copied:"已复制",ptitle:"宁波孚林国际贸易有限公司 – 宁波意大利商务园区",pdesc:"携手意大利伙伴在中国生产：宁波即用型厂房，面向意大利及欧洲中小制造企业，预计可降低生产成本45–65%。",
@@ -609,9 +713,30 @@ zh:{
  ddt:"本地供应链",
  ddp:"原材料和零部件来自周边产业集群，采购周期更短、成本更低。",
  det:"共享服务与政策支持",
- dep:"共享行政、物流及配套服务，并可享受面向外商投资的相关优惠政策。"
+ dep:"共享行政、物流及配套服务，并可享受面向外商投资的相关优惠政策。",
+ ck_t:"我们尊重您的隐私",
+ ck_p:"本网站仅使用技术性工具，不使用广告或用户画像类Cookie。经您同意后，网站将记住您选择的语言。",
+ ck_more:"Cookie说明",
+ ck_rej:"拒绝",
+ ck_cus:"自定义",
+ ck_all:"全部接受",
+ ck_save:"保存设置",
+ ck_close:"关闭",
+ ck_ct:"Cookie偏好设置",
+ ck_cp:"请选择要启用的类别。您可随时通过页面底部的链接更改。",
+ ck_n:"必要",
+ ck_nd:"网站正常运行及保存本次选择所必需，始终启用。",
+ ck_f:"偏好",
+ ck_fd:"下次访问时记住您选择的语言。",
+ ck_s:"统计",
+ ck_sd:"目前未使用。如日后统计访问量，仅在您同意后进行。",
+ pol_t:"Cookie与隐私说明",
+ pol_html:"<p>本说明介绍 <b>ningbofulllink.github.io</b> 网站如何使用Cookie及类似技术。</p>\n<h4>数据控制者</h4><p>宁波孚林国际贸易有限公司，宁波市江北区人民路132号银亿外滩大厦401室，邮编315020。联系方式：edoardo.albayrouti@aureasolarenergy.com</p>\n<h4>我们存储的信息</h4><ul>\n<li><b>必要</b> —— 您的Cookie选择，保存6个月。否则每次访问都会弹出提示。</li>\n<li><b>偏好</b> —— 网站语言（IT、EN、中文），仅在您同意后保存。该信息仅保存在您的设备上，不会发送给任何人。</li>\n<li><b>统计</b> —— 本网站目前未使用任何统计工具。如日后启用，仅对已同意的访客生效。</li></ul>\n<p>本网站不使用广告或用户画像类Cookie，也不加载第三方内容。高德地图和Google地图链接将打开外部网站，适用其各自的隐私政策。</p>\n<h4>邮件咨询</h4><p>如您来信，我们仅将您提供的信息（姓名、公司、联系方式）用于回复咨询，不会提供给第三方。您可随时致信上述邮箱，要求查阅或删除相关信息。</p>\n<h4>更改设置</h4><p>您可随时通过页面底部的“Cookie偏好设置”链接更改选择。</p>\n<p><small>最后更新：2026年12月</small></p>",
+ ft_pol:"隐私与Cookie",
+ ft_pref:"Cookie偏好设置"
 }};
 
+let CK=null; try{CK=JSON.parse(localStorage.getItem("fl_consent")||"null"); if(CK&&(Date.now()-CK.t>182*864e5||CK.v!==1))CK=null;}catch(e){}
 const h1=document.getElementById("h1"); let cur=null;
 function buildH1(txt,l){
   const parts = l==="zh" ? txt.split("|") : txt.split(" ");
@@ -626,12 +751,23 @@ function setLang(l){
   document.title=d.ptitle; const md=document.querySelector('meta[name=description]'); if(md) md.content=d.pdesc; cur=d;
   document.getElementById("ask").href="mailto:edoardo.albayrouti@aureasolarenergy.com?subject="+encodeURIComponent(d.mail_s)+"&body="+encodeURIComponent(d.mail_b);
     document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
-  try{localStorage.setItem("fl_lang",l)}catch(e){}
+  if(CK&&CK.pref){try{localStorage.setItem("fl_lang",l)}catch(e){}}
+  if(document.getElementById("pol")) document.getElementById("pol").innerHTML=d.pol_html;
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 let start="it";
-try{const s=localStorage.getItem("fl_lang"); if(s&&T[s])start=s; else{const n=(navigator.language||"").slice(0,2); if(n==="zh")start="zh"; else if(n!=="it")start="en";}}catch(e){}
+try{const s=(CK&&CK.pref)?localStorage.getItem("fl_lang"):null; if(s&&T[s])start=s; else{const n=(navigator.language||"").slice(0,2); if(n==="zh")start="zh"; else if(n!=="it")start="en";}}catch(e){}
 setLang(start);
+
+// cookie consent
+const ck=document.getElementById("ck"),ckc=document.getElementById("ckc"),ckp=document.getElementById("ckp"),cp=document.getElementById("ck_pref"),cs=document.getElementById("ck_stat");
+function saveCk(pref,stat){CK={v:1,t:Date.now(),pref:!!pref,stat:!!stat};try{localStorage.setItem("fl_consent",JSON.stringify(CK));if(CK.pref)localStorage.setItem("fl_lang",document.documentElement.lang==="zh-CN"?"zh":document.documentElement.lang);else localStorage.removeItem("fl_lang")}catch(e){}ck.classList.remove("on");ckc.classList.remove("on")}
+function openC(){cp.checked=!!(CK&&CK.pref);cs.checked=!!(CK&&CK.stat);ckc.classList.add("on")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ck]");if(!b)return;e.preventDefault();const a=b.dataset.ck;
+ if(a==="all")saveCk(1,1);else if(a==="reject")saveCk(0,0);else if(a==="save")saveCk(cp.checked,cs.checked);
+ else if(a==="custom")openC();else if(a==="close")ckc.classList.remove("on");else if(a==="policy")ckp.classList.add("on");else if(a==="closep")ckp.classList.remove("on")});
+addEventListener("keydown",e=>{if(e.key==="Escape"){ckp.classList.remove("on");ckc.classList.remove("on")}});
+if(!CK)setTimeout(()=>ck.classList.add("on"),900);
 
 // mobile menu
 const bg=document.getElementById("burger");
