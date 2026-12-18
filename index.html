@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ningbo Full Link International Trading Co., Ltd.</title>
 <meta name="claude:search" content="One-page corporate showcase website for a Ningbo-based import-export and sourcing company, in Italian, English and Chinese. Full-screen port photo opening with animated counters, four service cards, a four-step process timeline, company registration details and contacts with copy buttons. Deep navy and sky-blue design with scroll animations and a mobile menu.">
-<meta name="description" content="Ningbo Full Link International Trading Co., Ltd. – società cinese a proprietà italiana. Import, export, sourcing e assistenza commerciale in Cina dal 2016.">
+<meta name="description" content="Ningbo Full Link International Trading Co., Ltd. – società cinese a proprietà italiana. Import, export, sourcing e un polo produttivo per le PMI italiane a Ningbo.">
 <link rel="canonical" href="https://ningbofulllink.github.io/">
 <meta property="og:url" content="https://ningbofulllink.github.io/">
 <meta name="theme-color" content="#08192A">
@@ -82,20 +82,20 @@ body.mo header .burger{background:rgba(255,255,255,.12)!important}
 .rt{display:flex;align-items:center;gap:10px}
 @media(max-width:960px){nav.menu{display:none}.brand span{display:none}.burger{display:grid}}
 </style>
-<a class="skip" href="#chi-siamo" data-i="skip"></a>
+<a class="skip" href="#progetto" data-i="skip"></a>
 <div id="prog"></div>
 <header id="hd">
   <div class="wrap">
     <a href="#top" class="brand"><img src="img/logo-cut.png" alt="Full Link"><span>Ningbo Full Link<br>International Trading</span></a>
     <nav class="menu">
-      <a href="#chi-siamo" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a>
+      <a href="#progetto" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a>
     </nav>
     <div class="rt"><div class="lang" role="group" aria-label="Language"><button data-l="it">IT</button><button data-l="en">EN</button><button data-l="zh">中文</button></div>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button></div>
   </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="Menu">
-  <a href="#chi-siamo" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a>
+  <a href="#progetto" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a>
 </nav>
 
 <main id="top">
@@ -145,7 +145,7 @@ body.mo header .burger{background:rgba(255,255,255,.12)!important}
     <p class="lead rv d3" data-i="hero_lead"></p>
     <div class="btns rv d4">
       <a class="btn p" href="#contatti"><span data-i="cta_contact"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn g" href="#servizi" data-i="cta_services"></a>
+      <a class="btn g" href="#progetto" data-i="cta_services"></a>
     </div>
   </div>
   <div class="scroll-ind" aria-hidden="true"></div>
@@ -185,22 +185,35 @@ h2{font-size:clamp(32px,4.2vw,56px);line-height:1.06;letter-spacing:-.03em;font-
 .checks li svg{flex:none;width:28px;height:28px;padding:6px;border-radius:50%;background:rgba(61,164,222,.14);stroke:var(--blue-d)}
 @media(max-width:900px){.about{grid-template-columns:1fr}.float{left:14px}.float2{right:14px}}
 </style>
-<section class="s" id="chi-siamo">
+<style>
+.pj{position:relative;border-radius:28px;padding:34px 32px;color:#fff;background:radial-gradient(500px 300px at 90% 0%,rgba(61,164,222,.3),transparent 60%),linear-gradient(160deg,var(--navy),var(--navy-3));box-shadow:0 40px 80px rgba(8,25,42,.18)}
+.pj .stage{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:#D7ECF9;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);margin-bottom:22px}
+.pj .stage i{width:8px;height:8px;border-radius:50%;background:#FBBF24;box-shadow:0 0 0 0 rgba(251,191,36,.7);animation:pulse2 2s infinite}
+@keyframes pulse2{70%{box-shadow:0 0 0 10px rgba(251,191,36,0)}100%{box-shadow:0 0 0 0 rgba(251,191,36,0)}}
+.pi{display:flex;gap:16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}
+.pi:first-of-type{border-top:0}
+.pi .ic{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--blue-d))}
+.pi .ic svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pi h3{font-size:17px;font-weight:700;margin-bottom:4px}
+.pi p{font-size:14.5px;color:#A9BDCE}
+.ask{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.ask small{color:var(--muted);font-size:14px;max-width:320px}
+</style>
+<section class="s" id="progetto">
   <div class="wrap about">
     <div>
       <div class="kick rv" data-i="about_k"></div>
       <h2 class="rv d1" data-i="about_t"></h2>
       <p class="rv d2" data-i="about_p1"></p>
+      <p class="rv d2" data-i="about_p2"></p>
       <ul class="checks">
         <li class="rv d2"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i="about_c1"></span></li>
         <li class="rv d3"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i="about_c2"></span></li>
         <li class="rv d4"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i="about_c3"></span></li>
       </ul>
+      <div class="ask rv d4"><a class="btn p" id="ask" href="#contatti"><span data-i="pj_cta"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small data-i="pj_note"></small></div>
     </div>
-    <div class="ph rv-ph">
-      <div class="frame"><picture><source type="image/webp" srcset="img/office-sm.webp 800w, img/office.webp 1280w" sizes="(max-width:900px) 92vw, 600px"><img src="img/office.jpg" srcset="img/office-sm.jpg 800w, img/office.jpg 1280w" sizes="(max-width:900px) 92vw, 600px" alt="Ufficio a Ningbo" width="1280" height="960" loading="lazy" decoding="async" data-par="0.06"></picture></div>
-      <div class="float"><span class="flag"><i style="background:#1F8A4C"></i><i style="background:#fff"></i><i style="background:#D33A35"></i></span><div><b data-i="fl1b"></b><small data-i="fl1s"></small></div></div>
-    </div>
+    <div class="pj rv d2" id="pillars"><div class="stage"><i></i><span data-i="pj_stage"></span></div></div>
   </div>
 </section>
 
@@ -365,7 +378,7 @@ footer img{height:50px;width:auto;border-radius:4px}
       <img src="img/logo-full.png" alt="Full Link – Max &amp; Input">
       <div>© <span id="yr">2026</span> Ningbo Full Link International Trading Co., Ltd. · 宁波孚林国际贸易有限公司<br>USCC 91330200MA282RLJ1X</div>
     </div>
-    <nav class="fnav"><a href="#chi-siamo" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a></nav>
+    <nav class="fnav"><a href="#progetto" data-i="nav_about"></a><a href="#servizi" data-i="nav_services"></a><a href="#come-lavoriamo" data-i="nav_process"></a><a href="#azienda" data-i="nav_company"></a><a href="#contatti" data-i="nav_contact"></a></nav>
     <a href="#top" class="totop" aria-label="Top"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
   </div>
 </footer>
@@ -382,25 +395,29 @@ const ICON={
  chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/>',
  list:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8 11h6"/>',
  ok:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
- box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>'
+ box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+ fac:'<path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 17h2M12 17h2M17 17h2"/>',
+ ppl:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5A5 5 0 0121 19"/>'
 };
+const PIL=[["fac","pa"],["ship","pb"],["ppl","pc"],["doc","pd"]];
 const SRV=[["search","s1"],["shield","s2"],["ship","s3"],["lock","s4"]];
 const STEPS=[["chat","p1"],["list","p2"],["ok","p3"],["box","p4"]];
 document.getElementById("cards").innerHTML=SRV.map(([ic,k],i)=>`<div class="card rv d${i+1}"><div class="ic"><svg viewBox="0 0 24 24">${ICON[ic]}</svg></div><h3 data-i="${k}t"></h3><p data-i="${k}p"></p></div>`).join("");
+document.getElementById("pillars").insertAdjacentHTML("beforeend",PIL.map(([ic,k])=>`<div class="pi"><div class="ic"><svg viewBox="0 0 24 24">${ICON[ic]}</svg></div><div><h3 data-i="${k}t"></h3><p data-i="${k}p"></p></div></div>`).join(""));
 document.getElementById("tl").insertAdjacentHTML("beforeend",STEPS.map(([ic,k],i)=>`<div class="st" style="--dl:${.3+i*.45}s"><div class="dot"><svg viewBox="0 0 24 24">${ICON[ic]}</svg></div><h3 data-i="${k}t"></h3><p data-i="${k}p"></p></div>`).join(""));
 
 const T={
 it:{
  skip:"Vai al contenuto",copy:"Copia",copied:"Copiato",ptitle:"Ningbo Full Link – Il vostro partner italiano in Cina",pdesc:"Società cinese a proprietà italiana. Dal 2016 troviamo fornitori, seguiamo gli ordini e spediamo la merce dalla Cina all\'Italia.",
- nav_about:"Chi siamo",nav_services:"Servizi",nav_process:"Come lavoriamo",nav_company:"Dati societari",nav_contact:"Contatti",
+ nav_about:"Il progetto",nav_services:"Servizi",nav_process:"Come lavoriamo",nav_company:"Dati societari",nav_contact:"Contatti",
  hero_pill:"Import · Export · Sourcing — Ningbo, Cina",
  hero_title:"Il vostro partner italiano in Cina",
  hero_lead:"Società cinese a proprietà italiana. Dal 2016 troviamo fornitori, seguiamo gli ordini e spediamo la merce dalla Cina all'Italia.",
- cta_contact:"Contattaci",cta_services:"I servizi",
+ cta_contact:"Contattaci",cta_services:"Il progetto",
  st1:"Anno di fondazione",st2:"Anni di attività in Cina",st3:"Lingue: IT · EN · 中文",
- about_k:"Chi siamo",about_t:"La faccia degli italiani in Cina",
- about_p1:"Siamo una società cinese con sede a Ningbo, fondata nel 2016 e di proprietà italiana. Seguiamo sul posto ogni fase del vostro acquisto, parlando la vostra lingua.",
- about_c1:"Proprietà italiana, ufficio in Cina",about_c2:"Un solo referente dall'inizio alla fine",about_c3:"Spedizione diretta dalla fabbrica",
+ about_k:"Il progetto",about_t:"Un polo produttivo italiano a Ningbo",
+ about_p1:"Stiamo sviluppando un hub industriale a Ningbo dedicato alle piccole e medie imprese manifatturiere italiane ed europee: stabilimenti pronti all'uso dove insediare una propria unità produttiva, di assemblaggio o di magazzino.",
+ about_c1:"Capannoni in affitto, anche su misura",about_c2:"Logistica, filiera locale e personale",about_c3:"Un referente italiano per tutto il percorso",
  fl1b:"Proprietà italiana",fl1s:"A Ningbo dal 2016",
  srv_k:"Servizi",srv_t:"Cosa facciamo",srv_sub:"Dalla ricerca del fornitore alla consegna in Italia. Licenza import-export per un'ampia gamma di prodotti.",
  s1t:"Ricerca fornitori",s1p:"Troviamo i produttori giusti per prodotto, qualità e prezzo.",
@@ -416,19 +433,33 @@ it:{
  r1:"Ragione sociale",r3:"Codice unificato di credito sociale",r5:"Data di costituzione",r5v:"19 ottobre 2016",r6:"Rappresentante legale",r7:"Sede",
  ct_k:"Contatti",ct_t:"Parliamo del vostro progetto",ct_sub:"Scriveteci o chiamateci: rispondiamo in italiano, inglese e cinese.",
  of1_tag:"Cina",of1_t:"Ufficio di Ningbo",of1_role:"Direzione",of2_tag:"Italia",of2_t:"Referente per l'Italia",of2_role:"Sviluppo commerciale",
- of2_lang:"Italiano · English",of2_hours:"Lun–Ven, 9:00–18:00 (ora italiana)"
+ of2_lang:"Italiano · English",of2_hours:"Lun–Ven, 9:00–18:00 (ora italiana)",
+ about_p2:"Ningbo è uno dei primi porti al mondo e dal 2015 ospita una zona di cooperazione sino-italiana di livello nazionale. Mettiamo a disposizione la nostra presenza sul posto dal 2016 per accompagnare le aziende passo dopo passo.",
+ pj_stage:"Progetto in fase di studio",
+ pat:"Stabilimenti pronti all'uso",
+ pap:"Moduli produttivi e magazzini in locazione, con allestimento secondo le esigenze dell'azienda.",
+ pbt:"Porto e logistica",
+ pbp:"Vicinanza al porto di Ningbo-Zhoushan, ferrovia Cina–Europa, servizi doganali e spedizioni.",
+ pct:"Personale e formazione",
+ pcp:"Selezione e formazione di tecnici e operatori locali, supporto per il personale italiano.",
+ pdt:"Servizi alle imprese",
+ pdp:"Costituzione della società, contabilità, pratiche e rapporti con le autorità locali.",
+ pj_cta:"Manifesta il tuo interesse",
+ pj_note:"Stiamo raccogliendo le esigenze delle aziende interessate. Vi ricontattiamo in modo riservato.",
+ mail_s:"Interesse per il polo produttivo italiano a Ningbo",
+ mail_b:"Buongiorno,\nla nostra azienda è interessata al progetto di polo produttivo a Ningbo.\n\nAzienda:\nSettore:\nCosa vorremmo fare in Cina (produzione / assemblaggio / magazzino):\nSpazio indicativo (m²):\nTempi indicativi:\nReferente e telefono:\n\nGrazie"
 },
 en:{
  skip:"Skip to content",copy:"Copy",copied:"Copied",ptitle:"Ningbo Full Link – Your Italian partner in China",pdesc:"A Chinese company under Italian ownership. Since 2016 we have been finding suppliers, managing orders and shipping goods from China to Europe.",
- nav_about:"About us",nav_services:"Services",nav_process:"How we work",nav_company:"Company details",nav_contact:"Contact",
+ nav_about:"The project",nav_services:"Services",nav_process:"How we work",nav_company:"Company details",nav_contact:"Contact",
  hero_pill:"Import · Export · Sourcing — Ningbo, China",
  hero_title:"Your Italian partner in China",
  hero_lead:"A Chinese company under Italian ownership. Since 2016 we have been finding suppliers, managing orders and shipping goods from China to Europe.",
- cta_contact:"Contact us",cta_services:"Services",
+ cta_contact:"Contact us",cta_services:"The project",
  st1:"Year founded",st2:"Years of activity in China",st3:"Languages: IT · EN · 中文",
- about_k:"About us",about_t:"The Italian face in China",
- about_p1:"We are a Chinese company based in Ningbo, founded in 2016 and Italian-owned. We handle every step of your purchase on the ground, in your language.",
- about_c1:"Italian ownership, office in China",about_c2:"One contact from start to finish",about_c3:"Shipped directly from the factory",
+ about_k:"The project",about_t:"An Italian manufacturing hub in Ningbo",
+ about_p1:"We are developing an industrial hub in Ningbo for Italian and European small and medium-sized manufacturers: ready-to-use facilities where companies can set up their own production, assembly or warehouse unit.",
+ about_c1:"Facilities for lease, built to suit if needed",about_c2:"Logistics, local supply chain and staff",about_c3:"One Italian contact for the whole journey",
  fl1b:"Italian-owned",fl1s:"In Ningbo since 2016",
  srv_k:"Services",srv_t:"What we do",srv_sub:"From finding the supplier to delivery in Europe. Import-export licence covering a wide range of products.",
  s1t:"Supplier search",s1p:"We find the right manufacturers for your product, quality and price.",
@@ -444,19 +475,33 @@ en:{
  r1:"Registered name",r3:"Unified Social Credit Code",r5:"Date of incorporation",r5v:"19 October 2016",r6:"Legal representative",r7:"Address",
  ct_k:"Contact",ct_t:"Let's talk about your project",ct_sub:"Write or call us: we answer in Italian, English and Chinese.",
  of1_tag:"China",of1_t:"Ningbo office",of1_role:"Management",of2_tag:"Italy",of2_t:"Contact for Italy",of2_role:"Business development",
- of2_lang:"Italiano · English",of2_hours:"Mon–Fri, 9:00–18:00 (CET)"
+ of2_lang:"Italiano · English",of2_hours:"Mon–Fri, 9:00–18:00 (CET)",
+ about_p2:"Ningbo is one of the world's leading ports and since 2015 has hosted a national-level Sino-Italian cooperation zone. We bring our on-the-ground presence since 2016 to guide companies step by step.",
+ pj_stage:"Project in feasibility stage",
+ pat:"Ready-to-use facilities",
+ pap:"Production modules and warehouses for lease, fitted out to each company's needs.",
+ pbt:"Port and logistics",
+ pbp:"Close to Ningbo-Zhoushan port, China–Europe rail, customs and freight services.",
+ pct:"Staff and training",
+ pcp:"Recruiting and training local technicians and operators, support for Italian staff.",
+ pdt:"Business services",
+ pdp:"Company setup, accounting, permits and relations with local authorities.",
+ pj_cta:"Register your interest",
+ pj_note:"We are gathering the needs of interested companies and will get back to you confidentially.",
+ mail_s:"Interest in the Italian manufacturing hub in Ningbo",
+ mail_b:"Hello,\nour company is interested in the manufacturing hub project in Ningbo.\n\nCompany:\nSector:\nWhat we would like to do in China (production / assembly / warehouse):\nIndicative space (sqm):\nIndicative timing:\nContact person and phone:\n\nThank you"
 },
 zh:{
  skip:"跳到内容",copy:"复制",copied:"已复制",ptitle:"宁波孚林国际贸易有限公司 – 您在中国的意大利合作伙伴",pdesc:"由意大利人投资的中国公司。自2016年起为客户寻找供应商、跟进订单，并将货物从中国发运至意大利。",
- nav_about:"关于我们",nav_services:"服务",nav_process:"合作流程",nav_company:"公司信息",nav_contact:"联系我们",
+ nav_about:"项目介绍",nav_services:"服务",nav_process:"合作流程",nav_company:"公司信息",nav_contact:"联系我们",
  hero_pill:"进出口 · 采购服务 —— 中国宁波",
  hero_title:"您在中国的|意大利|合作伙伴",
  hero_lead:"一家由意大利人投资的中国公司。自2016年起，我们为客户寻找供应商、跟进订单，并将货物从中国发运至意大利。",
- cta_contact:"联系我们",cta_services:"服务内容",
+ cta_contact:"联系我们",cta_services:"项目介绍",
  st1:"成立年份",st2:"在华经营年限",st3:"工作语言",
- about_k:"关于我们",about_t:"意大利企业在中国的代表",
- about_p1:"我们是一家总部位于宁波的中国公司，成立于2016年，由意大利股东持有。我们在当地用您的语言跟进采购的每一个环节。",
- about_c1:"意大利股东，中国办公室",about_c2:"全程唯一对接人",about_c3:"工厂直接发货",
+ about_k:"项目介绍",about_t:"宁波意大利制造业园区",
+ about_p1:"我们正在宁波筹建一个面向意大利及欧洲中小制造企业的产业园区，提供即用型厂房，供企业设立自己的生产、组装或仓储单位。",
+ about_c1:"厂房租赁，可按需定制",about_c2:"物流、本地供应链与人员",about_c3:"全程意大利语对接",
  fl1b:"意大利投资",fl1s:"2016年起扎根宁波",
  srv_k:"服务",srv_t:"我们的服务",srv_sub:"从寻找供应商到货物运抵意大利。持有涵盖广泛商品类别的进出口资质。",
  s1t:"寻找供应商",s1p:"根据产品、质量和价格为您找到合适的生产商。",
@@ -472,7 +517,21 @@ zh:{
  r1:"公司名称",r3:"统一社会信用代码",r5:"成立日期",r5v:"2016年10月19日",r6:"法定代表人",r7:"地址",
  ct_k:"联系我们",ct_t:"欢迎洽谈合作",ct_sub:"欢迎来电或来信，我们可使用意大利语、英语和中文沟通。",
  of1_tag:"中国",of1_t:"宁波办公室",of1_role:"总经理",of2_tag:"意大利",of2_t:"意大利联络人",of2_role:"业务拓展",
- of2_lang:"意大利语 · 英语",of2_hours:"周一至周五 9:00–18:00（意大利时间）"
+ of2_lang:"意大利语 · 英语",of2_hours:"周一至周五 9:00–18:00（意大利时间）",
+ about_p2:"宁波拥有世界领先的港口，自2015年起设有国家级中意合作园区。我们自2016年扎根宁波，将全程陪伴入驻企业。",
+ pj_stage:"项目可行性研究阶段",
+ pat:"即用型厂房",
+ pap:"可租赁的生产模块与仓库，按企业需求进行装修配套。",
+ pbt:"港口与物流",
+ pbp:"毗邻宁波舟山港，连接中欧班列，提供报关与货运服务。",
+ pct:"人员与培训",
+ pcp:"招聘和培训本地技术人员与操作工，为意大利员工提供支持。",
+ pdt:"企业服务",
+ pdp:"公司注册、财务会计、审批手续及与地方政府的沟通。",
+ pj_cta:"登记意向",
+ pj_note:"我们正在收集意向企业的需求，并将以保密方式与您联系。",
+ mail_s:"关于宁波意大利制造业园区的意向",
+ mail_b:"您好，\n我司对宁波制造业园区项目感兴趣。\n\n公司名称：\n行业：\n在华计划（生产/组装/仓储）：\n所需面积（平方米）：\n预计时间：\n联系人及电话：\n\n谢谢"
 }};
 
 const h1=document.getElementById("h1"); let cur=null;
@@ -487,6 +546,7 @@ function setLang(l){
   document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i]; if(typeof v==="string") el.textContent=v;});
   buildH1(d.hero_title,l);
   document.title=d.ptitle; const md=document.querySelector('meta[name=description]'); if(md) md.content=d.pdesc; cur=d;
+  document.getElementById("ask").href="mailto:edoardo.albayrouti@aureasolarenergy.com?subject="+encodeURIComponent(d.mail_s)+"&body="+encodeURIComponent(d.mail_b);
     document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
   try{localStorage.setItem("fl_lang",l)}catch(e){}
 }
